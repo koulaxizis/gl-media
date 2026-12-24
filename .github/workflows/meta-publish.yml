@@ -1,0 +1,83 @@
+name: Publish to Instagram, Facebook, Threads
+
+# Publishes queue/<today>/ once Chris has approved it (post.json "approved": true).
+# Design: claude.ai artifact Q1dBf37WxyuHru4SDZkTxh, approved by Chris 24/12/2026 (model A).
+# Runs every 30 min between about 07:00 and 22:30 Athens; the script itself waits for
+# publish_at (09:00) and stops at 21:00. Manual run: pick a date (and dry run to test).
+on:
+  schedule:
+    - cron: "0,30 5-19 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Ημέρα YYYY-MM-DD (κενό = σήμερα)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Δοκιμή χωρίς δημοσίευση"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meta-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Publish the approved post
+        id: pub
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          THREADS_USER_ID: ${{ vars.THREADS_USER_ID }}
+          GRAPH_VERSION: ${{ vars.GRAPH_VERSION }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_DRY: ${{ inputs.dry_run }}
+        run: |
+          set +e
+          args=()
+          [ -n "$INPUT_DATE" ] && args+=(--date "$INPUT_DATE")
+          [ "$INPUT_DRY" = "true" ] && args+=(--dry-run)
+          python3 scripts/meta_publish.py "${args[@]}"
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Remove queue days older than 30 days
+        run: |
+          cutoff=$(date -u -d '30 days ago' +%Y-%m-%d)
+          for d in queue/*/; do
+            [ -d "$d" ] || continue
+            day=$(basename "$d")
+            if [[ "$day" < "$cutoff" ]]; then git rm -rq -- "$d"; fi
+          done
+
+      - name: Save result.json
+        run: |
+          git add -A queue
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898499+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Meta publish results $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::Το result.json δεν αποθηκεύτηκε (push απέτυχε)."
+          exit 1
+
+      - name: Fail the run when a platform failed
+        if: steps.pub.outputs.code != '0'
+        run: |
+          echo "::error::Κάποιο μέσο δεν δημοσιεύτηκε. Δες το log του βήματος «Publish the approved post» και το queue/<ημέρα>/result.json."
+          exit 1

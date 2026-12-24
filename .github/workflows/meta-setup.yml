@@ -1,0 +1,50 @@
+name: Set up Meta tokens (one-off)
+
+# Run once by hand after pasting the short-lived tokens (step card). Exchanges them for
+# long-lived ones, stores them as secrets, sets the IDs as variables, deletes the
+# temporary secrets and checks that Instagram accepts publishing. Publishes nothing.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meta-tokens
+  cancel-in-progress: false
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pynacl==1.5.0
+      - name: Exchange and store tokens
+        id: set
+        env:
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
+          META_APP_ID: ${{ vars.META_APP_ID }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          META_SHORT_USER_TOKEN: ${{ secrets.META_SHORT_USER_TOKEN }}
+          THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
+          THREADS_SHORT_TOKEN: ${{ secrets.THREADS_SHORT_TOKEN }}
+          GRAPH_VERSION: ${{ vars.GRAPH_VERSION }}
+        run: |
+          set +e
+          python3 scripts/meta_tokens.py setup
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Save token-status.json
+        if: always()
+        run: |
+          [ -f meta/token-status.json ] || exit 0
+          git add meta/token-status.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898499+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Meta token status after setup"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - if: steps.set.outputs.code != '0'
+        run: |
+          echo "::error::Το setup δεν ολοκληρώθηκε. Δες το log του βήματος «Exchange and store tokens»."
+          exit 1

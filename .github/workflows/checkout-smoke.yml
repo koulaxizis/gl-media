@@ -1,0 +1,67 @@
+name: Checkout smoke test
+
+# Weekly test cart on glarolykoi.net (Chris card 24/12/2026, Koulaxizis Σ18).
+# Public pages only, desktop 1280 and phone 360. It NEVER places an order:
+# checks/checkout/smoke.js aborts every checkout-submit request in the browser
+# and never types into the checkout form. No secrets are used.
+# A red run = the shop has a problem (or Cloudflare blocks the runner, step 0).
+# The Γλαρόλυκοι routine reads the latest run's conclusion and wakes only then.
+on:
+  schedule:
+    - cron: "13 8 * * 3"   # Wednesday ~10:13 Athens; GitHub may start it late
+  workflow_dispatch:
+  pull_request:
+    paths: ["checks/checkout/**", ".github/workflows/checkout-smoke.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checkout-smoke
+  cancel-in-progress: false
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [desktop, phone]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Playwright Chromium
+        working-directory: checks/checkout
+        run: |
+          npm init -y >/dev/null
+          npm install --no-audit --no-fund playwright@1 >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Run smoke test (${{ matrix.device }})
+        working-directory: checks/checkout
+        run: node smoke.js ${{ matrix.device }} out
+      - name: Summary
+        if: always()
+        working-directory: checks/checkout
+        run: |
+          f=out/${{ matrix.device }}.json
+          if [ -f "$f" ]; then
+            python3 - "$f" >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json, sys
+          d = json.load(open(sys.argv[1]))
+          print(f"### {d['tag']}: {'PASS' if d['ok'] else 'FAIL'}")
+          for s in d['steps']:
+              print(f"- {'✅' if s['ok'] else '❌'} {s['n']}")
+          PY
+          else
+            echo "### ${{ matrix.device }}: no result file" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Screenshots on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checkout-${{ matrix.device }}
+          path: checks/checkout/out/
+          retention-days: 7

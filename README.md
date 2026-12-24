@@ -26,6 +26,10 @@ Public URL patterns: `https://koulaxizis.github.io/gl-media/videos/<file>.mp4` �
 
 TikTok and YouTube Shorts stay on Buffer.
 
+## Checkout smoke test
+
+`checkout-smoke.yml` (Wednesdays ~10:13 Athens, or by hand) opens glarolykoi.net in Chromium as a desktop and a phone visitor, searches, fills a cart (below and above the 35 € free-shipping line, «3 για 2»), opens the checkout page and empties the cart. It never places an order: `checks/checkout/smoke.js` blocks every checkout-submit request and never types into the checkout form. Product ids and expected prices are in `checks/checkout/config.json`. A red run means a step failed; screenshots stay 7 days as run artifacts.
+
 ## Rules
 
 - Only material that is published on our social channels anyway goes here. Nothing private, no source files.

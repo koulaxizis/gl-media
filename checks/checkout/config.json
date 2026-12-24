@@ -1,0 +1,17 @@
+{
+  "base": "https://glarolykoi.net",
+  "search_term": "ψίθυρος",
+  "products": {
+    "book_under_35": 82126,
+    "books_to_cross_35": [79999, 80748],
+    "three_for_two": 79437
+  },
+  "expect": {
+    "under_35_subtotal": "13,00",
+    "under_35_total": "16,00",
+    "box_now_fee": "3,00",
+    "courier_fee": "6,00",
+    "three_for_two_total": "58,00"
+  },
+  "urls": { "cart": "/kalathi/", "checkout": "/tameio/" }
+}

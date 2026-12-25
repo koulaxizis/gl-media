@@ -2,9 +2,17 @@ name: Publish to Instagram, Facebook, Threads
 
 # Publishes queue/<today>/ once Chris has approved it (post.json "approved": true).
 # Design: claude.ai artifact Q1dBf37WxyuHru4SDZkTxh, approved by Chris 24/12/2026 (model A).
-# Runs every 30 min between about 07:00 and 22:30 Athens; the script itself waits for
-# publish_at (09:00) and stops at 21:00. Manual run: pick a date (and dry run to test).
+# Runs on every push that changes queue/ (the routine pushes the approved day right after
+# Chris's yes, and a queue/<day>/go.txt marker at publish time), and every 30 min between
+# about 07:00 and 22:30 Athens as a fallback (GitHub often skips scheduled runs).
+# The script itself waits for publish_at (09:00) and stops at 21:00.
+# Manual run: pick a date (and dry run to test).
 on:
+  push:
+    branches: [main]
+    paths:
+      - "queue/**"
+      - "!queue/**/result.json"
   schedule:
     - cron: "0,30 5-19 * * *"
   workflow_dispatch:

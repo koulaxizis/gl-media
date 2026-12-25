@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "publish_at": "2026-12-25T09:00:00+02:00",
-  "approved": false,
+  "approved": true,
   "kind": "image",
   "media": "post.jpg",
   "platforms": [

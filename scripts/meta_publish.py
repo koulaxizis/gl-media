@@ -135,8 +135,9 @@ class Publisher:
             p = self._call("POST", self.fb_url(f"{self.page_id}/photos"), self.page_token,
                            {"url": media_url, "message": text, "published": "true"}, "Facebook")
             pid = p.get("post_id") or p["id"]
-            link = self._call("GET", self.fb_url(pid), self.page_token, {"fields": "permalink_url"}, "Facebook")
-            return pid, link.get("permalink_url")
+            # permalink_url of a photo post can point at an internal profile id that
+            # does not open; facebook.com/<page>_<post> always redirects to the post.
+            return pid, f"https://www.facebook.com/{pid}"
         start = self._call("POST", self.fb_url(f"{self.page_id}/video_reels"), self.page_token,
                            {"upload_phase": "start"}, "Facebook")
         vid = start["video_id"]

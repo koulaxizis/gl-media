@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26",
+  "publish_at": "2026-12-26T09:00:00+02:00",
+  "approved": true,
+  "kind": "reel",
+  "media": "reel.mp4",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "threads"
+  ],
+  "texts": {
+    "instagram": "ig.txt",
+    "facebook": "fb.txt",
+    "threads": "threads.txt"
+  }
+}

@@ -218,9 +218,25 @@ class PublishTests(unittest.TestCase):
         d = make_day(self.root)
         fake = FakeMeta()
         (changed, failed), logs = run(d, fake, dry_run=True)
-        self.assertEqual(fake.calls, [])
+        self.assertEqual([c for c in fake.calls if c[0] == "POST"], [])
         self.assertFalse(changed or failed)
         self.assertEqual(len(logs), 3)
+
+    def test_dry_run_checks_unapproved_day_before_its_time(self):
+        d = make_day(self.root, approved=False, publish_at="2026-12-30T09:00:00+02:00")
+        fake = FakeMeta()
+        (changed, failed), logs = run(d, fake, dry_run=True)
+        self.assertEqual([c for c in fake.calls if c[0] == "POST"], [])
+        self.assertTrue(any(c[0] == "GET" for c in fake.calls))
+        self.assertFalse(changed or failed)
+        self.assertEqual(sum("θα δημοσίευε" in l for l in logs), 3)
+        self.assertFalse(os.path.exists(os.path.join(d, "result.json")))
+
+    def test_unapproved_day_is_not_published_by_a_real_run(self):
+        d = make_day(self.root, approved=False)
+        fake = FakeMeta()
+        run(d, fake)
+        self.assertEqual([c for c in fake.calls if c[0] == "POST"], [])
 
     def test_missing_secrets_skip_platform(self):
         d = make_day(self.root)

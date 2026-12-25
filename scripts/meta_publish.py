@@ -249,17 +249,20 @@ def run_day(day_dir, pub, now, scheduled=True, dry_run=False, online=media_onlin
     post, texts, result = load_day(day_dir)
     problems = validate(post, texts)
     if post.get("approved") is not True:
-        log(f"{day}: χωρίς έγκριση, τίποτα δεν δημοσιεύεται.")
-        return False, False
+        if not dry_run:
+            log(f"{day}: χωρίς έγκριση, τίποτα δεν δημοσιεύεται.")
+            return False, False
+        log(f"{day}: χωρίς έγκριση ακόμα, ο DRY RUN ελέγχει χωρίς να δημοσιεύσει.")
+        problems = [p for p in problems if "approved" not in p]
     if problems:
         log(f"{day}: ΣΦΑΛΜΑ στον φάκελο: " + "; ".join(problems))
         return False, True
     at = parse_time(post["publish_at"])
-    if now < at:
+    if now < at and not dry_run:
         log(f"{day}: προγραμματισμένο για {at.astimezone(ATHENS):%d/%m %H:%M}, όχι ακόμα.")
         return False, False
     local = now.astimezone(ATHENS)
-    if scheduled and (local.date().isoformat() != day or local.hour >= CUTOFF_HOUR):
+    if scheduled and not dry_run and (local.date().isoformat() != day or local.hour >= CUTOFF_HOUR):
         log(f"{day}: εκτός ημέρας ή μετά τις {CUTOFF_HOUR}:00, το προγραμματισμένο run δεν δημοσιεύει.")
         return False, False
     media_url = f"{PAGES_BASE}/queue/{day}/{post['media']}"
@@ -281,7 +284,13 @@ def run_day(day_dir, pub, now, scheduled=True, dry_run=False, online=media_onlin
             failed = True
             continue
         if dry_run:
-            log(f"{day} {name}: DRY RUN, θα δημοσίευε {post['kind']} με {len(texts[platform])} χαρακτήρες.")
+            try:
+                dup = pub.exists(platform, texts[platform], now)
+                state = "υπάρχει ήδη ίδιο post" if dup else "το token διαβάζει τον λογαριασμό"
+            except (m.MetaError, KeyError) as e:
+                state = f"ΣΦΑΛΜΑ ανάγνωσης: {e}"
+                failed = True
+            log(f"{day} {name}: DRY RUN, θα δημοσίευε {post['kind']} με {len(texts[platform])} χαρακτήρες ({state}).")
             continue
         try:
             if pub.exists(platform, texts[platform], now):

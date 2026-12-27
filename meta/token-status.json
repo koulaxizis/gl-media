@@ -1,24 +1,21 @@
 {
   "page": {
     "ok": true,
-    "name": "Ανεξάρτητες Εκδόσεις Γλαρόλυκοι",
-    "expires": "never"
-  },
-  "instagram": {
-    "ok": true,
-    "username": "glarolykoi",
-    "via": "page token",
     "expires": "never"
   },
   "threads": {
     "ok": true,
-    "username": "glarolykoi",
-    "expires": "unknown"
+    "expires": "2027-02-25"
+  },
+  "instagram": {
+    "ok": true,
+    "via": "page token",
+    "expires": "never"
   },
   "pat": {
     "ok": true,
     "expires": "unknown"
   },
-  "checked_at": "2026-12-24T21:51:48+00:00",
+  "checked_at": "2026-12-27T11:52:34+00:00",
   "warnings": []
 }

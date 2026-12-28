@@ -26,6 +26,13 @@ Public URL patterns: `https://koulaxizis.github.io/gl-media/videos/<file>.mp4` Â
 
 TikTok and YouTube Shorts stay on Buffer.
 
+## Free ebooks on other platforms
+
+`ebooks/catalog.json` lists our free ebooks (title, creators, ISBN, description, cover, rights group) as built from glarolykoi.net. Rights group `A`/`own` = may be offered worldwide, `B` = stores only in Greece (free archives everywhere), `check` = held back until its contract is checked.
+
+- `ebooks-ia.yml` (run by hand, dry run by default): uploads each title as `glarolykoi-ebook-<isbn>` to the Internet Archive with CC BY-NC-SA 4.0; existing items are never overwritten. Secrets: `IA_ACCESS_KEY`, `IA_SECRET_KEY` (archive.org/account/s3.php), `EBOOKS_ZIP_URL` (private link to a zip of `<isbn>.pdf`/`<isbn>.epub`). The book files never go into this repository.
+- `scripts/ebooks_exports.py` writes `ebooks/out/`: `google-play.csv` (price 0, countries per rights group), `d2d-checklist.md` (Draft2Digital), `zenodo.json` (scholarly titles).
+
 ## Rules
 
 - Only material that is published on our social channels anyway goes here. Nothing private, no source files.

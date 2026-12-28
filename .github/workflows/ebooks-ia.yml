@@ -1,0 +1,57 @@
+name: Ebooks to Internet Archive
+
+# Uploads our free ebooks to the Internet Archive (Open Library lists them from there).
+# Run by hand. Dry run by default: it only reports what it would upload.
+# Files: a zip of <isbn>.pdf / <isbn>.epub, fetched from the EBOOKS_ZIP_URL secret
+# (a private share link); never committed to this public repository.
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Really upload (otherwise dry run)"
+        type: boolean
+        default: false
+      only:
+        description: "Only these ISBNs, space separated (empty = all)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ebooks-ia
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the files (link stays secret)
+        env:
+          EBOOKS_ZIP_URL: ${{ secrets.EBOOKS_ZIP_URL }}
+        run: |
+          set -e
+          if [ -z "$EBOOKS_ZIP_URL" ]; then echo "Λείπει το secret EBOOKS_ZIP_URL"; exit 2; fi
+          mkdir -p "$RUNNER_TEMP/ebooks"
+          curl -sSfL -o "$RUNNER_TEMP/ebooks.zip" "$EBOOKS_ZIP_URL" > /dev/null
+          unzip -q -j "$RUNNER_TEMP/ebooks.zip" '*.pdf' '*.epub' -d "$RUNNER_TEMP/ebooks" || true
+          ls "$RUNNER_TEMP/ebooks" | wc -l
+      - name: Upload
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+        run: |
+          ARGS="--files $RUNNER_TEMP/ebooks"
+          if [ "${{ inputs.upload }}" = "true" ]; then ARGS="$ARGS --upload"; fi
+          if [ -n "${{ inputs.only }}" ]; then ARGS="$ARGS --only ${{ inputs.only }}"; fi
+          python3 scripts/ebooks_ia.py $ARGS
+      - name: Save the result
+        if: always() && inputs.upload
+        run: |
+          git config user.name "gl-media bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add ebooks/ia-result.json || true
+          git diff --cached --quiet || git commit -m "ebooks: Internet Archive result" && git push || true

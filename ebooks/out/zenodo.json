@@ -1,0 +1,28 @@
+[
+ {
+  "isbn": "9786185775476",
+  "metadata": {
+   "upload_type": "publication",
+   "publication_type": "book",
+   "title": "Innovative Spacing",
+   "creators": [
+    {
+     "name": "Vasileios Skarvelakis"
+    }
+   ],
+   "description": "Εξερευνήστε τη δυναμική τομή μεταξύ της εκπαίδευσης, της μηχανικής και του σχεδιασμού σε έναν οδηγό που επαναπροσδιορίζει τον τρόπο με τον οποίο αντιλαμβανόμαστε τους μαθησιακούς χώρους του 21ου αιώνα.",
+   "access_right": "open",
+   "license": "cc-by-nc-sa-4.0",
+   "imprint_publisher": "Ανεξάρτητες Εκδόσεις Γλαρόλυκοι",
+   "imprint_isbn": "9786185775476",
+   "publication_date": "2025-01-01",
+   "language": "eng",
+   "related_identifiers": [
+    {
+     "identifier": "https://glarolykoi.net/product/innovative-spacing-connecting-engineering-education-and-design-ebook/",
+     "relation": "isAlternateIdentifier"
+    }
+   ]
+  }
+ }
+]

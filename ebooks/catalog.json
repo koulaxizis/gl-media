@@ -1,0 +1,605 @@
+{
+ "publisher": "Ανεξάρτητες Εκδόσεις Γλαρόλυκοι",
+ "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "generated": "2026-12-28",
+ "titles": [
+  {
+   "product_id": 77326,
+   "title": "Ποιήματα Θανάτου",
+   "creators": [
+    "Χρήστος Κουλαξίζης"
+   ],
+   "illustrators": [
+    "Παναγιώτης Τσαούσης"
+   ],
+   "editors": [
+    "Φωτεινή Παναγιωτακοπούλου"
+   ],
+   "isbn": "9786188599833",
+   "year": "2022",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά βιβλία ενηλίκων",
+    "Ποίηση",
+    "Στοχασμός"
+   ],
+   "description": "Μια κατάδυση στα άδυτα της θνητότητας και της σιωπής, εκεί που η ποίηση συναντά το αναπόφευκτο τέλος με αφοπλιστική ειλικρίνεια.",
+   "url": "https://glarolykoi.net/product/poiimata-thanatoy-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/poiimata-thanatou.png",
+   "site_file": "woocommerce_uploads/2023/01/Χρήστος-Κουλαξίζης-Ποιήματα-Θανάτου-ejx3kx.pdf",
+   "rights_group": "own",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77354,
+   "title": "Ένα διαφορετικό Σκοτάδι",
+   "creators": [
+    "Λίνα Κατσή"
+   ],
+   "illustrators": [
+    "Παναγιώτης Τσαούσης"
+   ],
+   "editors": [
+    "Μάρω Κατσή"
+   ],
+   "isbn": "9786188633636",
+   "year": "2023",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά παιδικά βιβλία",
+    "Κοινωνικό",
+    "Παραμύθι"
+   ],
+   "description": "Μια ανατρεπτική και τρυφερή ιστορία που μας μαθαίνει να μην φοβόμαστε το σκοτάδι, αλλά να ανακαλύπτουμε το φως που κρύβεται μέσα του.",
+   "url": "https://glarolykoi.net/product/ena-diaforetiko-skotadi-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2023/01/ena-diaforetiko-skotadi.png",
+   "site_file": "woocommerce_uploads/2023/01/Λίνα-Κατσή-Ένα-διαφορετικό-Σκοτάδι-r5uzcw.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77356,
+   "title": "Η Λιχουδίτσα και τα μαγικά σοκολατάκια",
+   "creators": [
+    "Μαρία Διακάκη"
+   ],
+   "illustrators": [
+    "Παναγιώτης Τσαούσης"
+   ],
+   "editors": [
+    "Φωτεινή Παναγιωτακοπούλου"
+   ],
+   "isbn": "9786188599857",
+   "year": "2022",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά παιδικά βιβλία",
+    "Μαγειρική",
+    "Παραμύθι"
+   ],
+   "description": "Μπείτε στην πιο μυρωδάτη κουζίνα του κόσμου και ανακαλύψτε πώς η αγάπη και τα αγνά υλικά μπορούν να δημιουργήσουν την πιο γλυκιά μαγεία.",
+   "url": "https://glarolykoi.net/product/i-lichoyditsa-kai-ta-magika-sokolatakia-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/i-lixouditsa-kai-ta-magika-sokolatakia.png",
+   "site_file": "woocommerce_uploads/2023/01/Μαρία-Διακάκη-Η-Λιχουδίτσα-και-τα-μαγικά-σοκολατάκια-u1qizw.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77357,
+   "title": "Ο κυρ-Φώτης",
+   "creators": [
+    "Χρήστος Κουλαξίζης"
+   ],
+   "illustrators": [
+    "Παναγιώτης Τσαούσης"
+   ],
+   "editors": [
+    "Κανελλία Τούντα"
+   ],
+   "isbn": "9786188557055",
+   "year": "2021",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά παιδικά βιβλία",
+    "Εκπαιδευτικό",
+    "Παραμύθι"
+   ],
+   "description": "Γνωρίστε έναν διαφορετικό παππού που με την καθημερινότητά του παραδίδει τα πιο πολύτιμα μαθήματα ηθικής, αγάπης και σεβασμού προς κάθε έμβιο ον.",
+   "url": "https://glarolykoi.net/product/o-kyr-fotis-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/o-kyr-fotis.png",
+   "site_file": "woocommerce_uploads/2023/01/Χρήστος-Κουλαξίζης-Ο-κυρ-Φώτης-s0bx6t.pdf",
+   "rights_group": "own",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77359,
+   "title": "Λάκυ το αδεσποτάκι",
+   "creators": [
+    "Renee Friday",
+    "Χρήστος Κουλαξίζης"
+   ],
+   "illustrators": [
+    "Παναγιώτης Τσαούσης"
+   ],
+   "editors": [
+    "Κανελλία Τούντα"
+   ],
+   "isbn": "9786188557024",
+   "year": "2021",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά παιδικά βιβλία",
+    "Κοινωνικό",
+    "Παραμύθι"
+   ],
+   "description": "Μια συγκινητική ιστορία που διδάσκει τη δύναμη της αγάπης και τη σημασία της φροντίδας για κάθε αδέσποτη ψυχή που αναζητά ένα σπίτι.",
+   "url": "https://glarolykoi.net/product/laky-to-adespotaki-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/laky-to-adespotaki.png",
+   "site_file": "woocommerce_uploads/2023/01/Χρήστος-Κουλαξίζης-Renee-Friday-Λάκυ-το-αδεσποτάκι-yajqq8.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77362,
+   "title": "Κράτα το σαν φυλαχτό",
+   "creators": [
+    "Πόλυ Γιαννοπούλου"
+   ],
+   "illustrators": [
+    "Κατερίνα Φώσκολου"
+   ],
+   "editors": [
+    "Ηλίας Οικονομόπουλος"
+   ],
+   "isbn": "9786188599895",
+   "year": "2022",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά βιβλία ενηλίκων",
+    "Διήγημα",
+    "Διηγήματα",
+    "Πεζογραφία"
+   ],
+   "description": "Μια τρυφερή κατάδυση στις ρίζες μας και στις πολύτιμες στιγμές που φυλάμε σαν φυλαχτό μέσα στην ψυχή μας για να φωτίζουν το μέλλον.",
+   "url": "https://glarolykoi.net/product/krata-to-san-fylachto-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/11/krata-to-san-fylaxto.png",
+   "site_file": "woocommerce_uploads/2023/01/Πόλυ-Γιαννοπούλου-Κράτα-το-σαν-φυλαχτό-c5nbze.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77363,
+   "title": "Carpe Noctem",
+   "creators": [
+    "Ισαβέλλα Πρίτσα"
+   ],
+   "illustrators": [
+    "Ισαβέλλα Πρίτσα"
+   ],
+   "editors": [
+    "Κανελλία Τούντα"
+   ],
+   "isbn": "9786188557079",
+   "year": "2022",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά εφηβικά βιβλία",
+    "Παραμύθι",
+    "Φαντασία"
+   ],
+   "description": "Ένα ατμοσφαιρικό ταξίδι ανάμεσα στο φως και το σκοτάδι, όπου οι λέξεις γίνονται χρυσόσκονη και οι ψυχές συναντιούνται ξανά στις σελίδες μιας αιώνιας βιβλιοθήκης.",
+   "url": "https://glarolykoi.net/product/carpe-noctem-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/carpe-noctem.png",
+   "site_file": "woocommerce_uploads/2023/01/Ισαβέλλα-Πρίτσα-Carpe-Noctem-yrtliv.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77366,
+   "title": "Παραμύθια από παιδιά για παιδιά",
+   "creators": [
+    "Συλλογικό"
+   ],
+   "illustrators": [
+    "Ιβέτα Ναζλίδου",
+    "Τα παιδιά"
+   ],
+   "editors": [
+    "Φωτεινή Παναγιωτακοπούλου"
+   ],
+   "isbn": "9786188599819",
+   "year": "2022",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά παιδικά βιβλία",
+    "Παραμύθι",
+    "Συλλογή"
+   ],
+   "description": "Μια μοναδική συλλογή ιστοριών όπου η παιδική φαντασία γίνεται ο απόλυτος δημιουργός, προσφέροντας ένα ταξίδι στον κόσμο των ονείρων μέσα από τα μάτια των ίδιων των παιδιών.",
+   "url": "https://glarolykoi.net/product/paramythia-apo-paidia-gia-paidia-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/paramythia-apo-paidia-gia-paidia.png",
+   "site_file": "woocommerce_uploads/2023/01/Ιβέτα-Ναζλίδου-Παραμύθια-από-παιδιά-για-παιδιά-zft1ym.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77367,
+   "title": "Το μωράκι και τα σκιουράκια",
+   "creators": [
+    "Χρήστος Καρράς"
+   ],
+   "illustrators": [
+    "Παναγιώτης Τσαούσης"
+   ],
+   "editors": [
+    "Φωτεινή Παναγιωτακοπούλου"
+   ],
+   "isbn": "9786188557093",
+   "year": "2022",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά παιδικά βιβλία",
+    "Παραμύθι",
+    "Περιπέτεια"
+   ],
+   "description": "Μια τρυφερή ιστορία που εξυμνεί τη δύναμη της φιλίας και τη σημασία του να μοιράζεσαι τη χαρά σου με τους άλλους.",
+   "url": "https://glarolykoi.net/product/to-moraki-kai-ta-skioyrakia-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/to-moraki-kai-ta-skiourakia.png",
+   "site_file": "woocommerce_uploads/2023/01/Χρήστος-Καρράς-Το-μωράκι-και-τα-σκιουράκια-764kez.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77368,
+   "title": "Τα χέρια μου",
+   "creators": [
+    "Nicky Andrews"
+   ],
+   "illustrators": [
+    "Nicky Andrews"
+   ],
+   "editors": [
+    "Κανελλία Τούντα"
+   ],
+   "isbn": "9786188557000",
+   "year": "2021",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά βιβλία ενηλίκων",
+    "Πεζογραφία",
+    "Ποίηση"
+   ],
+   "description": "Μια τρυφερή ποιητική αναδρομή στις στιγμές που μας διαμορφώνουν, μέσα από τη δύναμη της αφής και την αιώνια κίνηση της θάλασσας.",
+   "url": "https://glarolykoi.net/product/ta-cheria-moy-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/ta-xeria-mou.png",
+   "site_file": "woocommerce_uploads/2023/01/Nicky-Andrews-Τα-χέρια-μου-6sbcv6.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77369,
+   "title": "Το μωράκι και τα σκιουράκια: Χριστούγεννα",
+   "creators": [
+    "Χρήστος Καρράς"
+   ],
+   "illustrators": [
+    "Παναγιώτης Τσαούσης"
+   ],
+   "editors": [
+    "Φωτεινή Παναγιωτακοπούλου"
+   ],
+   "isbn": "9786188633612",
+   "year": "2022",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά παιδικά βιβλία",
+    "Παραμύθι",
+    "Χριστουγεννιάτικο"
+   ],
+   "description": "Ζήστε τη μαγεία των γιορτών μέσα από μια ιστορία που θυμίζει σε μικρούς και μεγάλους ότι το πολυτιμότερο δώρο των Χριστουγέννων είναι η προσφορά και η αγάπη.",
+   "url": "https://glarolykoi.net/product/to-moraki-kai-ta-skioyrakia-christoygenna-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/to-moraki-kai-ta-skiourakia-xristougenna.png",
+   "site_file": "woocommerce_uploads/2023/01/Χρήστος-Καρράς-Το-μωράκι-και-τα-σκιουράκια-Χριστούγεννα-mjrtql.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77379,
+   "title": "Η Μίκα και η υπόσχεση του Καλοκαιριού",
+   "creators": [
+    "Κυριάκος Νικολαΐδης"
+   ],
+   "illustrators": [
+    "Παναγιώτης Τσαούσης"
+   ],
+   "editors": [
+    "Φωτεινή Παναγιωτακοπούλου"
+   ],
+   "isbn": "9786188599871",
+   "year": "2022",
+   "language": "ell",
+   "category": [
+    "Παραμύθι",
+    "Περιπέτεια",
+    "Ψηφιακά παιδικά βιβλία"
+   ],
+   "description": "Ανακαλύψτε τη μαγεία που κρύβεται στην υπόσχεση ενός καλοκαιριού και τη δύναμη ενός παιδιού που τολμά να ακούσει τους ψιθύρους της φύσης.",
+   "url": "https://glarolykoi.net/product/i-mika-kai-i-yposchesi-toy-kalokairioy-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2022/12/i-mika-kai-i-yposxesi-tou-kalokairiou.png",
+   "site_file": "woocommerce_uploads/2023/01/Κυριάκος-Νικολαϊδης-Η-Μίκα-και-η-υπόσχεση-του-Καλοκαιριού-pcb5vs.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77488,
+   "title": "Μια φορά κι έναν καιρό, ήταν ο Γιάννης",
+   "creators": [
+    "Δέσποινα Ρωμανέλη"
+   ],
+   "illustrators": [
+    "Δημήτρης Ρωμανέλης"
+   ],
+   "editors": [
+    "Φωτεινή Παναγιωτακοπούλου"
+   ],
+   "isbn": "9786188633650",
+   "year": "2023",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά παιδικά βιβλία",
+    "Ειδική αγωγή",
+    "Παραμύθι"
+   ],
+   "description": "Ένα συγκινητικό παραμύθι που ανοίγει ένα παράθυρο στον κόσμο της διαφορετικότητας και διδάσκει τη δύναμη της ουσιαστικής επικοινωνίας.",
+   "url": "https://glarolykoi.net/product/mia-fora-ki-enan-kairo-itan-o-giannis-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2023/02/mia-fora-ki-enan-kairo-itan-o-giannis.png",
+   "site_file": "woocommerce_uploads/2023/02/Δέσποινα-Ρωμανέλη-Μια-φορά-κι-έναν-καιρό-ήταν-ο-Γιάννης...-ojkb8g.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  },
+  {
+   "product_id": 77575,
+   "title": "Όλα για εκείνη",
+   "creators": [
+    "Κανελλία Τούντα"
+   ],
+   "illustrators": [
+    "Στεφανία Αϊβαλάκι"
+   ],
+   "editors": [
+    "Μάρω Κατσή"
+   ],
+   "isbn": "9786188633681",
+   "year": "2023",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά εφηβικά βιβλία",
+    "Δυστοπία",
+    "Μυθιστόρημα"
+   ],
+   "description": "Μια συγκλονιστική περιπέτεια επιβίωσης σε έναν κόσμο που έχει καταρρεύσει, όπου η αγάπη ενός πατέρα γίνεται η μοναδική πυξίδα μέσα στο απόλυτο σκοτάδι.",
+   "url": "https://glarolykoi.net/product/ola-gia-ekeini-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2023/03/ola-gia-ekeini.png",
+   "site_file": "woocommerce_uploads/2023/03/Κανελλία-Τούντα-Όλα-για-εκείνη-inbxrb.pdf",
+   "rights_group": "B",
+   "territory_stores": "GR"
+  },
+  {
+   "product_id": 77615,
+   "title": "Οδηγίες χρήσης",
+   "creators": [
+    "Nicky Andrews"
+   ],
+   "illustrators": [
+    "Έλενα Ζελίν"
+   ],
+   "editors": [
+    "Μάρω Κατσή"
+   ],
+   "isbn": "9786185775032",
+   "year": "2023",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά βιβλία ενηλίκων",
+    "Διηγήματα",
+    "Πεζογραφία"
+   ],
+   "description": "Μια τολμηρή και αφοπλιστικά ειλικρινής συλλογή μικρών ιστοριών που αποτυπώνει την πολυπλοκότητα των ανθρώπινων σχέσεων κάτω από τα φώτα της πόλης.",
+   "url": "https://glarolykoi.net/product/odigies-chrisis-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2023/04/odigies-xrisis.png",
+   "site_file": "woocommerce_uploads/2023/04/Nicky-Andrews-Οδηγίες-χρήσης-ecupim.pdf",
+   "rights_group": "B",
+   "territory_stores": "GR"
+  },
+  {
+   "product_id": 77662,
+   "title": "Μια Κυριακή στην Τσαντούπολη",
+   "creators": [
+    "Χάρης Γαντζούδης"
+   ],
+   "illustrators": [
+    "Παναγιώτης Τσαούσης"
+   ],
+   "editors": [
+    "Φωτεινή Παναγιωτακοπούλου"
+   ],
+   "isbn": "9786185775018",
+   "year": "2023",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά παιδικά βιβλία",
+    "Παραμύθι",
+    "Φαντασία"
+   ],
+   "description": "Ανακαλύψτε έναν κόσμο όπου οι τσάντες αποκτούν φωνή και οι Κυριακές μεταμορφώνονται σε μια ατελείωτη γιορτή φαντασίας και παιχνιδιού.",
+   "url": "https://glarolykoi.net/product/mia-kyriaki-stin-tsantoypoli-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2023/04/mia-kyriaki-stin-tsantoupoli.png",
+   "site_file": "woocommerce_uploads/2023/04/Χάρης-Γαντζούδης-Μια-Κυριακή-στην-Τσαντούπολη-zkdgv6.pdf",
+   "rights_group": "check",
+   "territory_stores": "HOLD"
+  },
+  {
+   "product_id": 77746,
+   "title": "Εκκωφαντικές Σιωπές",
+   "creators": [
+    "Έλενα Ζελίν"
+   ],
+   "illustrators": [
+    "Έλενα Ζελίν"
+   ],
+   "editors": [
+    "Μάρω Κατσή"
+   ],
+   "isbn": "9786185775056",
+   "year": "2023",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά βιβλία ενηλίκων",
+    "Ποίηση",
+    "Τέχνη"
+   ],
+   "description": "Μια μυσταγωγική περιπλάνηση στον κόσμο των ανείπωτων συναισθημάτων, όπου η σιωπή αποκτά φωνή μέσα από τον λυρικό λόγο και τη δυναμική εικονογράφηση.",
+   "url": "https://glarolykoi.net/product/ekkofantikes-siopes-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2023/06/ekkofantikes-siopes.png",
+   "site_file": "woocommerce_uploads/2023/05/Έλενα-Ζελίν-Εκκωφαντικές-σιωπές-skpvio.pdf",
+   "rights_group": "B",
+   "territory_stores": "GR"
+  },
+  {
+   "product_id": 77832,
+   "title": "Όνειρα στο Σύμπαν",
+   "creators": [
+    "Μανώλης Μανιαδάκης"
+   ],
+   "illustrators": [
+    "Nik Anex"
+   ],
+   "editors": [
+    "Έλενα Ζελίν"
+   ],
+   "isbn": "9786185775070",
+   "year": "2023",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά βιβλία ενηλίκων",
+    "Ποίηση",
+    "Στοχασμός"
+   ],
+   "description": "Μια συγκλονιστική περιπλάνηση στα όρια της ύπαρξης, εκεί που η ανθρώπινη ψυχή συναντά την απεραντοσύνη του γαλαξία.",
+   "url": "https://glarolykoi.net/product/oneira-sto-sympan-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2023/08/oneira-sto-sympan.png",
+   "site_file": "woocommerce_uploads/2023/07/Μανώλης-Μανιαδάκης-Όνειρα-στο-σύμπαν-yviju9.pdf",
+   "rights_group": "B",
+   "territory_stores": "GR"
+  },
+  {
+   "product_id": 78097,
+   "title": "Οδοιπόρος",
+   "creators": [
+    "Δημήτρης Νίκου"
+   ],
+   "illustrators": [
+    "Γλαρόλυκοι"
+   ],
+   "editors": [
+    "Έλενα Ζελίν"
+   ],
+   "isbn": "9786185775155",
+   "year": "2023",
+   "language": "ell",
+   "category": [
+    "Διήγημα",
+    "Διηγήματα",
+    "Πεζογραφία",
+    "Ψηφιακά βιβλία ενηλίκων"
+   ],
+   "description": "Μια μυσταγωγική διαδρομή στις αθέατες πτυχές της ανθρώπινης ύπαρξης, όπου κάθε βήμα αποτελεί μια νέα ανακάλυψη του εαυτού.",
+   "url": "https://glarolykoi.net/product/odoiporos-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2023/10/odoiporos.png",
+   "site_file": "woocommerce_uploads/2023/09/Δημήτρης-Νίκου-Οδοιπόρος-s4mzsz.pdf",
+   "rights_group": "B",
+   "territory_stores": "GR"
+  },
+  {
+   "product_id": 80261,
+   "title": "Επ' αυτού",
+   "creators": [
+    "Μιχάλης Κατσιγιάννης"
+   ],
+   "illustrators": [
+    "Μιχάλης Κατσιγιάννης"
+   ],
+   "editors": [
+    "Γλαρόλυκοι"
+   ],
+   "isbn": "9786185775421",
+   "year": "2025",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά βιβλία ενηλίκων",
+    "Ποίηση",
+    "Σύγχρονη λογοτεχνία"
+   ],
+   "description": "Μια σύγχρονη αναβίωση της κλασικής φόρμας του σονέτου, που ισορροπεί με ακρίβεια ανάμεσα στον αυστηρό ρυθμό και τη συναισθηματική ελευθερία.",
+   "url": "https://glarolykoi.net/product/ep-aytou-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2025/06/ep-aytou.png",
+   "site_file": "woocommerce_uploads/2025/06/Μιχάλης-Κατσιγιάννης-Επ-αυτού-x4rxkp.pdf",
+   "rights_group": "B",
+   "territory_stores": "GR"
+  },
+  {
+   "product_id": 80309,
+   "title": "Innovative Spacing",
+   "creators": [
+    "Vasileios Skarvelakis"
+   ],
+   "illustrators": [
+    "Vasileios Skarvelakis"
+   ],
+   "editors": [
+    "Peer reviewed"
+   ],
+   "isbn": "9786185775476",
+   "year": "2025",
+   "language": "eng",
+   "category": [
+    "Ψηφιακά βιβλία ενηλίκων",
+    "Εκπαιδευτική τεχνολογία",
+    "Επιστημονικά συγγράμματα"
+   ],
+   "description": "Εξερευνήστε τη δυναμική τομή μεταξύ της εκπαίδευσης, της μηχανικής και του σχεδιασμού σε έναν οδηγό που επαναπροσδιορίζει τον τρόπο με τον οποίο αντιλαμβανόμαστε τους μαθησιακούς χώρους του 21ου αιώνα.",
+   "url": "https://glarolykoi.net/product/innovative-spacing-connecting-engineering-education-and-design-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2025/06/innovative-spacing.png",
+   "site_file": "woocommerce_uploads/2025/06/Vasileios-Skarvelakis-Innovative-Spacing-Connecting-Education-Engineering-and-Design-irdlhz.pdf",
+   "rights_group": "B",
+   "territory_stores": "GR"
+  },
+  {
+   "product_id": 81321,
+   "title": "Τα όνειρα της Μύριαμ",
+   "creators": [
+    "Ζηνοβία-Χριστίνα Λιάπη"
+   ],
+   "illustrators": [
+    "Αλεξάνδρα Κατσινέλου"
+   ],
+   "editors": [
+    "Μάρω Κατσή"
+   ],
+   "isbn": "9786185775209",
+   "year": "2023",
+   "language": "ell",
+   "category": [
+    "Ψηφιακά βιβλία ενηλίκων",
+    "Κοινωνικό",
+    "Μυθιστόρημα"
+   ],
+   "description": "Ένα συγκλονιστικό λογοτεχνικό ταξίδι που μας καλεί να επαναπροσδιορίσουμε τη σχέση μας με το ζωικό βασίλειο και να αναζητήσουμε την παγκόσμια αρμονία.",
+   "url": "https://glarolykoi.net/product/ta-oneira-tis-myriam-ebook/",
+   "cover": "https://glarolykoi.net/wp-content/uploads/2024/01/ta-oneira-tis-myriam.png",
+   "site_file": "woocommerce_uploads/2026/01/Ζηνοβία-Χριστίνα-Λιάπη-Τα-όνειρα-της-Μύριαμ-j23rrw.pdf",
+   "rights_group": "A",
+   "territory_stores": "WORLD"
+  }
+ ]
+}

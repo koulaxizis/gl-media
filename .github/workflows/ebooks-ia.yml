@@ -43,10 +43,14 @@ jobs:
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+          DO_UPLOAD: ${{ inputs.upload }}
+          ONLY: ${{ inputs.only }}
         run: |
+          set -f
           ARGS="--files $RUNNER_TEMP/ebooks"
-          if [ "${{ inputs.upload }}" = "true" ]; then ARGS="$ARGS --upload"; fi
-          if [ -n "${{ inputs.only }}" ]; then ARGS="$ARGS --only ${{ inputs.only }}"; fi
+          if [ "$DO_UPLOAD" = "true" ]; then ARGS="$ARGS --upload"; fi
+          ONLY_CLEAN=$(printf '%s' "$ONLY" | tr -cd '0-9 ')
+          if [ -n "$ONLY_CLEAN" ]; then ARGS="$ARGS --only $ONLY_CLEAN"; fi
           python3 scripts/ebooks_ia.py $ARGS
       - name: Save the result
         if: always() && inputs.upload
@@ -54,4 +58,4 @@ jobs:
           git config user.name "gl-media bot"
           git config user.email "actions@users.noreply.github.com"
           git add ebooks/ia-result.json || true
-          git diff --cached --quiet || git commit -m "ebooks: Internet Archive result" && git push || true
+          if ! git diff --cached --quiet; then git commit -m "ebooks: Internet Archive result" && git push; fi
